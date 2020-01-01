@@ -1,10 +1,10 @@
 We implemented edge_data interface in Edge.
 
-**src** - The source of the edge.
-**dest** - The destination of the edge.
-**weight** - The weight of the edge.
-**tag** - Integer value that helps with algorithems.
-**info** - String matadata that helps with algorithems.
+**src** - The source of the edge.<br />
+**dest** - The destination of the edge.<br />
+**weight** - The weight of the edge.<br />
+**tag** - Integer value that helps with algorithems.<br />
+**info** - String matadata that helps with algorithems.<br />
 
 Edge function:
 * Constructors- create a new Edge from the data parameters.
