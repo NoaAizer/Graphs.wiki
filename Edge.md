@@ -7,7 +7,7 @@ tag - Integer value that helps with algorithems.
 info - String matadata that helps with algorithems.
 
 Edge function:
-* Constructors- create a new Edge from a given Edge.
+* Constructors- create a new Edge from the data parameters.
 * getSrc() - Returns the id of the source node of this edge.
 * getDest() - Returns the id of the destination node of this edge.
 * getWeight() - Returns the weight of this edge (positive value).
