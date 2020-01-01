@@ -1,10 +1,10 @@
 We implemented node_data interface in Node.
 
-key- The ID of the node.
-location- The location of the code.
-weight - holds the weight of the node.
-tag- Integer useful for algorithems.
-info- a matadata String useful for algorithems.
+**key**- The ID of the node.
+**location**- The location of the code.
+**weight** - holds the weight of the node.
+**tag**- Integer useful for algorithems.
+**info**- a matadata String useful for algorithems.
 
 Node function:
 * Constructors- create a new Node from the data parameters.
