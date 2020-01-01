@@ -1,11 +1,11 @@
 We implemented the graph interface in Dgraph:
 
-The graph is a collection of nodes and edges.
-We implemented the nodes and edges by the data structure – HashMap.
-**nodes** - key as Integer value represents the key of a vertex and value is the pointer to the actual vertex. 
-**edges** - node_data as key and value is a HashMap of edges with destination as key and edge_data representing the edge as value. 
-**edgesCounter** - counts the amount of edges. 
-**mc** - counts the number of actions taken on the graph.
+The graph is a collection of nodes and edges.<br />
+We implemented the nodes and edges by the data structure – HashMap.<br />
+**nodes** - key as Integer value represents the key of a vertex and value is the pointer to the actual vertex. <br />
+**edges** - node_data as key and value is a HashMap of edges with destination as key and edge_data representing the edge as value. <br />
+**edgesCounter** - counts the amount of edges. <br />
+**mc** - counts the number of actions taken on the graph.<br />
 
 DGraph function:
 * Constructors- creates an empty graph (default constructor) and builds a new graph from a given graph.
